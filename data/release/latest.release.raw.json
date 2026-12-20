@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8384664,
       "digest": null,
-      "download_count": 1051,
+      "download_count": 1052,
       "created_at": "2025-01-15T21:51:19Z",
       "updated_at": "2025-01-15T21:51:20Z",
       "browser_download_url": "https://github.com/termkit/gama/releases/download/v1.2.1/gama-linux-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7995544,
       "digest": null,
-      "download_count": 428,
+      "download_count": 429,
       "created_at": "2025-01-15T21:51:21Z",
       "updated_at": "2025-01-15T21:51:22Z",
       "browser_download_url": "https://github.com/termkit/gama/releases/download/v1.2.1/gama-linux-arm64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8201602,
       "digest": null,
-      "download_count": 189,
+      "download_count": 190,
       "created_at": "2025-01-15T21:51:25Z",
       "updated_at": "2025-01-15T21:51:26Z",
       "browser_download_url": "https://github.com/termkit/gama/releases/download/v1.2.1/gama-macos-arm64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": null,
-      "download_count": 189,
+      "download_count": 190,
       "created_at": "2025-01-15T21:51:26Z",
       "updated_at": "2025-01-15T21:51:26Z",
       "browser_download_url": "https://github.com/termkit/gama/releases/download/v1.2.1/gama-macos-arm64.sha256"
